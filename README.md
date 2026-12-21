@@ -1,2 +1,2 @@
 # rg-test
-Testing RepoGuardian webhook integration.
+Testing RepoGuardian PostgreSQL persistence.
